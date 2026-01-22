@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hồ sơ của tôi - HuuHoa</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/profile.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="main-header">
+        <div class="header-top">
+            <div class="logo"><span>HuuHoa Profile</span></div>
+            <nav class="main-nav"><a href="index.html">Trang chủ</a><a href="#" onclick="logout()">Đăng xuất</a></nav>
+        </div>
+    </header>
+
+    <main class="container profile-container">
+        <div class="profile-sidebar">
+            <img src="https://ui-avatars.com/api/?name=User&background=random" alt="Avatar" class="user-avatar" id="avatar-img">
+            <h3 class="user-name" id="sidebar-name">Đang tải...</h3>
+            <p class="user-email" id="sidebar-email">...</p>
+
+            <div class="profile-menu">
+                <div class="menu-item active" onclick="switchTab('orders', this)">
+                    <i class="fas fa-box"></i> Lịch sử đơn hàng
+                </div>
+                <div class="menu-item" onclick="switchTab('addresses', this)">
+                    <i class="fas fa-map-marker-alt"></i> Sổ địa chỉ
+                </div>
+                <div class="menu-item" onclick="switchTab('settings', this)">
+                    <i class="fas fa-user-cog"></i> Thông tin cá nhân
+                </div>
+                <div class="menu-item logout-btn" onclick="logout()" style="color:#dc2626;">
+                    <i class="fas fa-sign-out-alt"></i> Đăng xuất
+                </div>
+            </div>
+        </div>
+
+        <div class="profile-content">
+            
+            <div id="tab-orders">
+                <h2 class="content-header">Lịch sử đơn hàng</h2>
+                <div style="overflow-x: auto;">
+                    <table class="order-table">
+                        <thead>
+                            <tr>
+                                <th>Mã đơn</th>
+                                <th>Ngày đặt</th>
+                                <th>Tổng tiền</th>
+                                <th>Trạng thái</th>
+                                <th>Hành động</th>
+                            </tr>
+                        </thead>
+                        <tbody id="order-list-body">
+                            </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div id="tab-addresses" style="display: none;">
+                <h2 class="content-header">Sổ địa chỉ nhận hàng</h2>
+                
+                <div style="background:#f9fafb; padding:20px; border-radius:8px; margin-bottom:20px; border:1px solid #eee;">
+                    <h4 style="margin-bottom:10px;">Thêm địa chỉ mới</h4>
+                    <div style="display:flex; gap:10px;">
+                        <input type="text" id="new-address-input" class="form-control" placeholder="Nhập địa chỉ chi tiết (Số nhà, đường, phường/xã...)" style="flex:1; margin-bottom:0;">
+                        <button class="btn btn-primary" onclick="addNewAddress()" style="width: auto; white-space: nowrap;">Thêm</button>
+                    </div>
+                </div>
+
+                <div id="address-list">
+                    </div>
+            </div>
+
+            <div id="tab-settings" style="display: none;">
+                <h2 class="content-header">Thông tin cá nhân</h2>
+                <form class="update-form" onsubmit="handleUpdateProfile(event)">
+                    <div class="form-group">
+                        <label>Họ và tên:</label>
+                        <input type="text" id="edit-fullname" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Email (Không thể đổi):</label>
+                        <input type="email" id="edit-email" disabled style="background:#f3f4f6; cursor:not-allowed;">
+                    </div>
+                    <div class="form-group">
+                        <label>Số điện thoại:</label>
+                        <input type="text" id="edit-phone" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="width: auto; padding-left: 30px; padding-right: 30px;">
+                        <i class="fas fa-save"></i> Lưu thay đổi
+                    </button>
+                </form>
+            </div>
+
+        </div>
+    </main>
+
+    <div id="invoice-modal" class="invoice-modal">
+        <div class="invoice-content">
+            <span class="close-invoice" onclick="closeInvoice()">&times;</span>
+            <div id="invoice-detail-body">
+                </div>
+            <div style="text-align: center; margin-top: 20px;">
+                <button class="btn btn-primary" onclick="window.print()">
+                    <i class="fas fa-print"></i> In hóa đơn
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/profile.js"></script>
+</body>
+</html>

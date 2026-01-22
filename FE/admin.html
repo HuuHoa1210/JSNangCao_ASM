@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="css/admin.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <header class="main-header" style="border-radius:0; margin-bottom:0;">
+        <div class="header-top">
+            <div class="logo"><span>HuuHoa Admin</span></div>
+            <nav class="main-nav">
+                <a href="index.html"><i class="fas fa-home"></i> Xem trang chủ</a>
+                <a href="#" onclick="logout()"><i class="fas fa-sign-out-alt"></i> Đăng xuất</a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="admin-container">
+        <div class="admin-nav">
+            <a onclick="showSection('products')" class="nav-tab active" id="tab-products"><i class="fas fa-box"></i> Sản
+                phẩm</a>
+            <a onclick="showSection('orders')" class="nav-tab" id="tab-orders"><i class="fas fa-shopping-cart"></i> Đơn
+                hàng</a>
+            <a onclick="showSection('users')" class="nav-tab" id="tab-users"><i class="fas fa-users"></i> Tài khoản</a>
+            <a onclick="showSection('categories')" class="nav-tab" id="tab-categories"><i class="fas fa-tags"></i> Danh
+                mục</a>
+        </div>
+
+        <div id="products-section">
+            <div style="display:flex; justify-content:space-between; align-items:center;">
+                <h2>Danh sách sản phẩm</h2>
+                <button class="btn btn-success" id="toggle-form-btn"><i class="fas fa-plus"></i> Thêm mới</button>
+            </div>
+
+            <div class="form-popup" id="product-form-container">
+                <h3>Thông tin sản phẩm</h3>
+                <form id="product-form">
+                    <input type="hidden" id="product-id">
+                    <div class="form-group"><label>Tên sản phẩm:</label><input type="text" id="name" required></div>
+                    <div class="form-group"><label>Giá (VNĐ):</label><input type="number" id="price" required></div>
+                    <div class="form-group">
+                        <label>Hình ảnh:</label>
+                        <div class="upload-box">
+                            <input type="file" id="file-upload" accept="image/*" style="display:none">
+                            <button type="button" class="btn btn-primary"
+                                onclick="document.getElementById('file-upload').click()">Chọn ảnh</button>
+                            <input type="text" id="image-url" placeholder="Hoặc dán link ảnh...">
+                        </div>
+                        <img id="preview-img" src="">
+                    </div>
+                    <div class="form-group">
+                        <label>Danh mục:</label>
+                        <select id="category">
+                            <option value="" disabled selected>-- Chọn danh mục --</option>
+                        </select>
+                    </div>
+                    <div class="form-group"><label>Mô tả:</label><textarea id="description" rows="2"></textarea></div>
+                    <div class="form-group">
+                        <label>Trạng thái:</label>
+                        <select id="isFeatured">
+                            <option value="false">Bình thường</option>
+                            <option value="true">Hot (Nổi bật)</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="width:100%">Lưu sản phẩm</button>
+                </form>
+            </div>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Hình</th>
+                        <th>Tên</th>
+                        <th>Giá</th>
+                        <th>Danh mục</th>
+                        <th>Loại</th>
+                        <th>Hành động</th>
+                    </tr>
+                </thead>
+                <tbody id="product-table-body"></tbody>
+            </table>
+        </div>
+
+        <div id="orders-section" style="display:none;">
+            <h2>Quản lý đơn hàng</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID Đơn</th>
+                        <th>Khách hàng</th>
+                        <th>Tổng tiền</th>
+                        <th>Thanh toán</th>
+                        <th>Trạng thái</th>
+                        <th>Hành động</th>
+                    </tr>
+                </thead>
+                <tbody id="order-table-body"></tbody>
+            </table>
+        </div>
+
+        <div id="users-section" style="display:none;">
+            <h2>Danh sách người dùng</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Họ tên</th>
+                        <th>Email</th>
+                        <th>SĐT</th>
+                        <th>Vai trò</th>
+                        <th>Hành động</th>
+                    </tr>
+                </thead>
+                <tbody id="user-table-body"></tbody>
+            </table>
+        </div>
+        <div id="categories-section" style="display:none;">
+            <div style="display:flex; justify-content:space-between; align-items:center;">
+                <h2>Danh sách danh mục</h2>
+                <button class="btn btn-success" onclick="toggleCategoryForm()">
+                    <i class="fas fa-plus"></i> Thêm danh mục
+                </button>
+            </div>
+
+            <div class="form-popup" id="category-form-container"
+                style="display:none; margin-top:15px; max-width: 500px;">
+                <h3>Nhập tên danh mục mới</h3>
+                <form id="category-form">
+                    <div class="form-group">
+                        <label>Tên danh mục:</label>
+                        <input type="text" id="cat-name" required placeholder="Ví dụ: Giày dép...">
+                    </div>
+                    <button type="submit" class="btn btn-primary">Lưu lại</button>
+                </form>
+            </div>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Tên danh mục</th>
+                        <th>Hành động</th>
+                    </tr>
+                </thead>
+                <tbody id="category-table-body">
+                </tbody>
+            </table>
+        </div>
+    </div>
+    <div id="invoice-modal" class="invoice-modal">
+        <div class="invoice-content">
+            <span class="close-invoice" onclick="closeInvoice()">&times;</span>
+            <div id="invoice-detail-body">
+                </div>
+            <div style="text-align: center; margin-top: 20px;">
+                <button class="btn btn-primary" onclick="window.print()">
+                    <i class="fas fa-print"></i> In hóa đơn
+                </button>
+            </div>
+        </div>
+    </div>
+    <footer class="main-footer">
+        <p>Liên hệ: 0123 456 789 | Email: support@huuhoa.vn</p>
+        <p>© 2025 HuuHoa</p>
+    </footer>
+    <script src="js/admin.js"></script>
+</body>
+
+</html>

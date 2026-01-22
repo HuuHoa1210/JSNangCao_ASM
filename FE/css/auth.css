@@ -1,0 +1,98 @@
+/* --- auth.css: ĐĂNG NHẬP/ĐĂNG KÝ --- */
+
+/* 1. KHUNG CHỨA FORM (Căn giữa, giới hạn chiều rộng) */
+.auth-container {
+    max-width: 400px; /* Giới hạn chiều rộng tối đa */
+    width: 90%;       /* Trên mobile sẽ chiếm 90% màn hình */
+    margin: 80px auto; /* Căn giữa màn hình, cách top 80px */
+    padding: 30px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1); /* Bóng đổ mềm */
+    border: 1px solid #f3f4f6;
+}
+
+/* 2. TAB CHUYỂN ĐỔI (Đăng nhập / Đăng ký) */
+.auth-tabs {
+    display: flex;
+    margin-bottom: 25px;
+    border-bottom: 2px solid #f3f4f6;
+}
+
+.auth-tab {
+    flex: 1;
+    text-align: center;
+    padding: 12px;
+    cursor: pointer;
+    font-weight: 600;
+    color: #9ca3af;
+    transition: all 0.2s;
+}
+
+.auth-tab:hover {
+    color: #4f46e5;
+    background-color: #f9fafb;
+}
+
+.auth-tab.active {
+    color: #4f46e5;
+    border-bottom: 2px solid #4f46e5;
+    margin-bottom: -2px; /* Đè lên viền bottom của container */
+}
+
+/* 3. CÁC Ô NHẬP LIỆU */
+.form-control {
+    width: 100%; /* Chiếm hết chiều rộng của khung cha (400px) */
+    padding: 12px 15px;
+    margin-bottom: 15px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    outline: none;
+    font-size: 0.95rem;
+    transition: 0.2s;
+    box-sizing: border-box; /* Quan trọng: Để padding không làm phình to ô input */
+}
+
+.form-control:focus {
+    border-color: #4f46e5;
+    box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.1);
+}
+
+/* 4. NÚT BẤM (Gọn gàng) */
+.btn-primary {
+    width: 100%;
+    padding: 12px;
+    font-size: 1rem;
+    font-weight: bold;
+    background-color: #4f46e5;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.btn-primary:hover {
+    background-color: #4338ca;
+}
+
+/* 5. TIỆN ÍCH KHÁC */
+.hidden {
+    display: none;
+}
+
+.auth-link {
+    display: block;
+    margin-top: 15px;
+    text-align: center;
+    font-size: 0.9rem;
+}
+
+.auth-link a {
+    color: #4f46e5;
+    text-decoration: none;
+}
+
+.auth-link a:hover {
+    text-decoration: underline;
+}

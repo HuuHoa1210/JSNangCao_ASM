@@ -1,0 +1,421 @@
+/* --- style.css: CODE DÙNG CHUNG --- */
+
+/* 1. RESET & BASIC */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: system-ui, -apple-system, sans-serif;
+    background: #f9fafb;
+    color: #111827;
+    line-height: 1.5;
+
+    /* Sticky Footer Magic */
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    /* Chiều cao tối thiểu bằng 100% màn hình */
+    margin: 0;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+/* 2. HEADER */
+.main-header {
+    background: radial-gradient(circle at top left, #4f46e5, #0f172a);
+    color: #fff;
+    padding-bottom: 24px;
+    border-bottom-left-radius: 32px;
+    border-bottom-right-radius: 32px;
+    box-shadow: 0 16px 40px rgba(15, 23, 42, 0.5);
+    margin-bottom: 30px;
+}
+
+.header-top {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 14px 20px 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo span {
+    font-weight: 900;
+    font-size: 1.5rem;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+
+/* NAV */
+.main-nav {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    position: relative;
+    z-index: 100;
+}
+
+.main-nav a {
+    color: #e5e7eb;
+    position: relative;
+    padding-bottom: 4px;
+    font-size: 0.95rem;
+}
+
+.main-nav a:hover::after {
+    width: 100%;
+}
+
+.main-nav a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 2px;
+    background: #f97316;
+    transition: width 0.2s ease;
+}
+
+/* SEARCH INPUT (Header) */
+.header-search input {
+    padding: 7px 12px;
+    border-radius: 99px;
+    border: 1px solid #cbd5f5;
+    outline: none;
+    font-size: 0.9rem;
+    width: 220px;
+}
+
+/* 3. FOOTER */
+main,
+.container,
+.admin-container,
+.auth-container {
+    flex: 1;
+    width: 100%;
+}
+
+.main-footer {
+    background: #0f172a;
+    /* Màu tối giống Header */
+    color: #94a3b8;
+    padding: 30px 20px;
+    text-align: center;
+    font-size: 0.9rem;
+    border-top: 4px solid #4f46e5;
+    width: 100%;
+    margin-top: auto;
+}
+
+.main-footer p {
+    margin-bottom: 5px;
+}
+
+/* 4. LAYOUT & UTILS */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px 40px;
+}
+
+.products-grid {
+    display: grid;
+    gap: 20px;
+    grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+}
+
+/* 5. BUTTONS (Dùng chung toàn web) */
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+    gap: 8px;
+    font-size: 0.95rem;
+}
+
+.btn:hover {
+    filter: brightness(1.1);
+    transform: translateY(-1px);
+}
+
+.btn-primary {
+    background-color: #4f46e5;
+    color: white;
+}
+
+.btn-danger {
+    background-color: #ef4444;
+    color: white;
+}
+
+.btn-add-cart {
+    background-color: #059669;
+    color: white;
+    width: 100%;
+    margin-top: 10px;
+}
+
+/* 6. PRODUCT CARD (Dùng ở trang chủ & sp liên quan) */
+.product-card {
+    background: white;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.product-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    background: #eee;
+}
+
+.product-info {
+    padding: 15px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.product-name {
+    font-size: 1rem;
+    font-weight: 600;
+    margin-bottom: 5px;
+    color: #1f2937;
+}
+
+.product-price {
+    color: #dc2626;
+    font-weight: 700;
+    font-size: 1.1rem;
+}
+
+.product-desc {
+    font-size: 0.85rem;
+    color: #6b7280;
+    margin-bottom: 8px;
+    flex: 1;
+}
+
+/* Badges */
+.product-badges {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    display: flex;
+    gap: 5px;
+}
+
+.badge {
+    font-size: 0.7rem;
+    padding: 3px 8px;
+    border-radius: 99px;
+    background: rgba(255, 255, 255, 0.9);
+    font-weight: bold;
+}
+
+.badge-featured {
+    color: #b91c1c;
+    background: #fee2e2;
+}
+
+.badge-new {
+    color: #047857;
+    background: #dcfce7;
+}
+
+.product-category {
+    font-size: 0.8rem;
+    background: #e0f2fe;
+    color: #0369a1;
+    padding: 3px 8px;
+    border-radius: 4px;
+    display: inline-block;
+}
+
+
+/* --- style.css: Badge số lượng giỏ hàng --- */
+.cart-badge {
+    background-color: #ef4444; /* Màu đỏ */
+    color: white;
+    font-size: 0.75rem;
+    font-weight: bold;
+    padding: 2px 6px;
+    border-radius: 10px; /* Bo tròn */
+    position: absolute; /* Để căn chỉnh vị trí so với chữ Giỏ hàng */
+    top: -8px;
+    right: -10px;
+    min-width: 18px;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    animation: popIn 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+@keyframes popIn {
+    from { transform: scale(0); }
+    to { transform: scale(1); }
+}
+/* --- style.css: THÊM STYLE CHO HÓA ĐƠN POPUP --- */
+
+/* Màn hình nền mờ */
+.invoice-modal {
+    display: none;
+    /* Mặc định ẩn */
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6);
+    z-index: 1000;
+    justify-content: center;
+    align-items: center;
+    animation: fadeIn 0.3s;
+}
+
+/* Tờ hóa đơn */
+.invoice-content {
+    background: white;
+    width: 500px;
+    max-width: 90%;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    position: relative;
+    max-height: 90vh;
+    /* Tránh tràn màn hình */
+    overflow-y: auto;
+}
+
+/* Nút tắt */
+.close-invoice {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    font-size: 1.5rem;
+    cursor: pointer;
+    color: #666;
+}
+
+.close-invoice:hover {
+    color: #000;
+}
+
+/* Chi tiết trong hóa đơn */
+.invoice-header-box {
+    text-align: center;
+    border-bottom: 2px dashed #ddd;
+    padding-bottom: 20px;
+    margin-bottom: 20px;
+}
+
+.invoice-title {
+    font-size: 1.5rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin-bottom: 5px;
+}
+
+.invoice-id {
+    font-size: 0.9rem;
+    color: #666;
+}
+
+.invoice-info p {
+    margin-bottom: 8px;
+    font-size: 0.95rem;
+}
+
+.invoice-info strong {
+    width: 100px;
+    display: inline-block;
+}
+
+.invoice-items-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    font-size: 0.9rem;
+}
+
+.invoice-items-table th {
+    border-bottom: 1px solid #000;
+    padding: 8px 0;
+    text-align: left;
+}
+
+.invoice-items-table td {
+    border-bottom: 1px solid #eee;
+    padding: 10px 0;
+}
+
+.text-right {
+    text-align: right;
+}
+
+.invoice-summary {
+    border-top: 2px solid #000;
+    padding-top: 15px;
+    text-align: right;
+}
+
+.invoice-summary p {
+    margin-bottom: 5px;
+}
+
+.invoice-total {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #d32f2f;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+/* 7. RESPONSIVE CHUNG */
+@media (max-width: 768px) {
+    .header-top {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .header-search input {
+        width: 100%;
+    }
+}

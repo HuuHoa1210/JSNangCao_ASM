@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giỏ hàng - HuuHoa</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/cart.css">
+    
+</head>
+
+<body>
+    <header class="main-header">
+        <div class="header-top">
+            <div class="logo"><span>HuuHoa Cart</span></div>
+            <nav class="main-nav"><a href="index.html">Tiếp tục mua sắm</a></nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <h2>Giỏ hàng của bạn 🛒</h2>
+        <table class="cart-table">
+            <thead>
+                <tr>
+                    <th>Sản phẩm</th>
+                    <th>Hình ảnh</th>
+                    <th>Giá</th>
+                    <th>Số lượng</th>
+                    <th>Thành tiền</th>
+                    <th>Xóa</th>
+                </tr>
+            </thead>
+            <tbody id="cart-body"></tbody>
+        </table>
+
+        <div class="total-section">
+            <p>Tổng tiền: <span id="cart-total" style="color:red">0 đ</span></p>
+            <button class="btn btn-primary" onclick="goToCheckout()">Tiếp tục thanh toán 
+                <i class="fas fa-arrow-right"></i></button>
+        </div>
+    </main>
+    <footer class="main-footer">
+        <p>Liên hệ: 0123 456 789 | Email: support@huuhoa.vn</p>
+        <p>© 2025 HuuHoa</p>
+    </footer>
+    <script src="js/cart.js"></script>
+</body>
+
+</html>

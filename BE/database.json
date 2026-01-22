@@ -1,0 +1,612 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Bàn phím cơ RGB siêu nhạy",
+      "price": 890000,
+      "image": "./img/banphimrgb.png",
+      "description": "Bàn phím cơ thiết kế tinh tế, đèn RGB 16,8 triệu màu, switch xanh cho cảm giác bấm cực đã.",
+      "category": "Đồ điện tử",
+      "isFeatured": true,
+      "date": "2025-01-20"
+    },
+    {
+      "id": "2",
+      "name": "Tai nghe Bluetooth Gaming RGB",
+      "price": 450000,
+      "image": "./img/tainghe.png",
+      "description": "Âm thanh vòm 7.1, micro lọc tiếng ồn, đèn RGB cực ngầu cho game thủ.",
+      "category": "Đồ điện tử",
+      "isFeatured": true,
+      "date": "2025-01-10"
+    },
+    {
+      "id": "3",
+      "name": "Chuột gaming không dây",
+      "price": 260000,
+      "image": "./img/chuot.png",
+      "description": "Chuột siêu nhẹ 75g, DPI 12800, phản hồi nhanh chuẩn eSports.",
+      "category": "Đồ điện tử",
+      "isFeatured": false,
+      "date": "2024-12-28"
+    },
+    {
+      "id": "4",
+      "name": "Webcam Full HD 1080p",
+      "price": 350000,
+      "image": "./img/webcam.png",
+      "description": "Camera rõ nét, hỗ trợ học online và livestream chuyên nghiệp.",
+      "category": "Đồ điện tử",
+      "isFeatured": false,
+      "date": "2024-12-15"
+    },
+    {
+      "id": "5",
+      "name": "Loa Bluetooth mini",
+      "price": 290000,
+      "image": "./img/loabluetooth.png",
+      "description": "Loa nhỏ gọn, âm trầm mạnh, pin trâu lên đến 10 giờ.",
+      "category": "Đồ điện tử",
+      "isFeatured": true,
+      "date": "2025-01-22"
+    },
+    {
+      "id": "6",
+      "name": "Sạc dự phòng 20000mAh",
+      "price": 340000,
+      "image": "./img/sacduphong.png",
+      "description": "Hỗ trợ sạc nhanh PD 20W, an toàn chống cháy nổ.",
+      "category": "Đồ điện tử",
+      "isFeatured": false,
+      "date": "2024-11-30"
+    },
+    {
+      "id": "7",
+      "name": "Đồng hồ thông minh Sport Pro",
+      "price": 690000,
+      "image": "./img/smartwatch.png",
+      "description": "Theo dõi sức khỏe, đo nhịp tim, chống nước IP67, đa dạng mặt đồng hồ.",
+      "category": "Đồ điện tử",
+      "isFeatured": true,
+      "date": "2025-01-25"
+    },
+    {
+      "id": "8",
+      "name": "Soundbar Mini 2.1",
+      "price": 720000,
+      "image": "./img/soundbarmini.png",
+      "description": "Âm thanh sống động, bass mạnh, xem phim cực đỉnh.",
+      "category": "Đồ điện tử",
+      "isFeatured": false,
+      "date": "2024-12-01"
+    },
+    {
+      "id": "9",
+      "name": "USB 128GB tốc độ cao",
+      "price": 210000,
+      "image": "./img/usb.png",
+      "description": "Tốc độ đọc ghi nhanh, bền bỉ, thiết kế kim loại sang trọng.",
+      "category": "Đồ điện tử",
+      "isFeatured": false,
+      "date": "2025-01-02"
+    },
+    {
+      "id": "10",
+      "name": "Hoodie oversize streetwear",
+      "price": 330000,
+      "image": "./img/hoodie.png",
+      "description": "Form rộng cá tính, chất nỉ ấm, phong cách đường phố hiện đại.",
+      "category": "Quần áo",
+      "isFeatured": true,
+      "date": "2024-12-18"
+    },
+    {
+      "id": "11",
+      "name": "Áo thun graphic vintage",
+      "price": 199000,
+      "image": "./img/aothungraphic.png",
+      "description": "Họa tiết retro, vải cotton thoáng mát, lên đồ chill khỏi bàn.",
+      "category": "Quần áo",
+      "isFeatured": true,
+      "date": "2025-01-21"
+    },
+    {
+      "id": "12",
+      "name": "Áo sơ mi Hàn Quốc",
+      "price": 259000,
+      "image": "./img/somi.png",
+      "description": "Chất vải mềm, form chuẩn, phong cách thanh lịch chuẩn Hàn.",
+      "category": "Quần áo",
+      "isFeatured": false,
+      "date": "2024-11-29"
+    },
+    {
+      "id": "13",
+      "name": "Quần jean slimfit unisex",
+      "price": 310000,
+      "image": "./img/jean.png",
+      "description": "Co giãn tốt, tôn dáng, dễ phối mọi outfit.",
+      "category": "Quần áo",
+      "isFeatured": false,
+      "date": "2025-01-05"
+    },
+    {
+      "id": "14",
+      "name": "Áo croptop nữ cá tính",
+      "price": 159000,
+      "image": "./img/croptop.png",
+      "description": "Thiết kế năng động, tôn dáng, item không thể thiếu của phái nữ.",
+      "category": "Quần áo",
+      "isFeatured": true,
+      "date": "2024-12-10"
+    },
+    {
+      "id": "15",
+      "name": "Áo khoác bomber thời thượng",
+      "price": 420000,
+      "image": "./img/bomber.png",
+      "description": "Bomber dáng rộng, chất liệu dày dặn, mặc lên chất vô cực.",
+      "category": "Quần áo",
+      "isFeatured": true,
+      "date": "2025-01-17"
+    },
+    {
+      "id": "16",
+      "name": "Áo sweater basic",
+      "price": 240000,
+      "image": "./img/sweater1.png",
+      "description": "Nỉ dày, ấm, form đẹp, dễ phối với mọi outfit mùa lạnh.",
+      "category": "Quần áo",
+      "isFeatured": false,
+      "date": "2024-12-25"
+    },
+    {
+      "id": "17",
+      "name": "Váy suông nhẹ nhàng tiểu thư",
+      "price": 299000,
+      "image": "./img/vaysuong.png",
+      "description": "Phong cách nữ tính, dễ thương, tôn dáng nhẹ nhàng.",
+      "category": "Quần áo",
+      "isFeatured": false,
+      "date": "2025-01-08"
+    },
+    {
+      "id": "18",
+      "name": "Áo polo nam cao cấp",
+      "price": 270000,
+      "image": "./img/polo.png",
+      "description": "Chất cá sấu mềm, thoáng khí, phong cách trưởng thành.",
+      "category": "Quần áo",
+      "isFeatured": true,
+      "date": "2024-12-08"
+    },
+    {
+      "id": "19",
+      "name": "Quần short thể thao unisex",
+      "price": 180000,
+      "image": "./img/quanshort.png",
+      "description": "Siêu nhẹ, thoáng mát, phù hợp chạy bộ và tập luyện.",
+      "category": "Quần áo",
+      "isFeatured": false,
+      "date": "2025-01-12"
+    },
+    {
+      "id": "20",
+      "name": "Áo Quarter Zip",
+      "price": 2000000,
+      "image": "https://res.cloudinary.com/dzid1xaba/image/upload/v1764553838/uwu2nnmnkbzrqf2zk6xf.webp",
+      "category": "Quần áo",
+      "description": "Mẫu Sweatshirt cổ cao có khóa kéo. Được làm bằng sợi Cotton nhập khẩu siêu mềm",
+      "isFeatured": true,
+      "date": "2025-12-01"
+    },
+    {
+      "id": "21",
+      "name": "Quan thun",
+      "price": 12213213,
+      "image": "https://res.cloudinary.com/dzid1xaba/image/upload/v1764554161/nb1yxwimx6wscsyhcolr.jpg",
+      "category": "Quần áo",
+      "description": "abcszsdz",
+      "isFeatured": false,
+      "date": "2025-12-01"
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "email": "hoaro57@gmail.com",
+      "password": "123",
+      "fullname": "Admin User",
+      "phone": "0999999999",
+      "role": "admin"
+    },
+    {
+      "id": "2",
+      "email": "sang@gmail.com",
+      "password": "123",
+      "fullname": "Đoàn Văn Sáng",
+      "phone": "0123456789",
+      "role": "user"
+    },
+    {
+      "id": "05b2",
+      "fullname": "huuhoa",
+      "email": "hoaba@gmail.com",
+      "password": "1234",
+      "phone": "123123123",
+      "role": "user",
+      "address": "120 Yên Lãng",
+      "addresses": [
+        {
+          "id": "1765156694830",
+          "detail": "120 yen lang"
+        },
+        {
+          "id": "1765156703781",
+          "detail": "abc yyyy"
+        }
+      ]
+    },
+    {
+      "id": "1765157032920",
+      "fullname": "aababa",
+      "email": "hoaba1@gmaill.com",
+      "password": "123",
+      "phone": "113213213",
+      "role": "user",
+      "address": ""
+    },
+    {
+      "id": "1765157067286",
+      "fullname": "huuuu",
+      "email": "123@gmail.com",
+      "password": "123",
+      "phone": "123",
+      "role": "user",
+      "address": ""
+    }
+  ],
+  "orders": [
+    {
+      "id": "8a10",
+      "userId": "1",
+      "userName": "Admin User",
+      "userPhone": "0999999999",
+      "items": [
+        {
+          "id": "2",
+          "name": "Tai nghe Bluetooth Gaming RGB",
+          "price": 450000,
+          "image": "./img/tainghe.png",
+          "description": "Âm thanh vòm 7.1, micro lọc tiếng ồn, đèn RGB cực ngầu cho game thủ.",
+          "category": "Đồ điện tử",
+          "isFeatured": true,
+          "date": "2025-01-10",
+          "quantity": 2
+        },
+        {
+          "id": "1",
+          "name": "Bàn phím cơ RGB siêu nhạy",
+          "price": 890000,
+          "image": "./img/banphimrgb.png",
+          "description": "Bàn phím cơ thiết kế tinh tế, đèn RGB 16,8 triệu màu, switch xanh cho cảm giác bấm cực đã.",
+          "category": "Đồ điện tử",
+          "isFeatured": true,
+          "date": "2025-01-20",
+          "quantity": 1
+        }
+      ],
+      "totalPrice": 1790000,
+      "date": "2025-12-07",
+      "status": "Đã hủy"
+    },
+    {
+      "id": "c514",
+      "userId": "05b2",
+      "userName": "huuhoa",
+      "userPhone": "123123123",
+      "items": [
+        {
+          "id": "2",
+          "name": "Tai nghe Bluetooth Gaming RGB",
+          "price": 450000,
+          "image": "./img/tainghe.png",
+          "description": "Âm thanh vòm 7.1, micro lọc tiếng ồn, đèn RGB cực ngầu cho game thủ.",
+          "category": "Đồ điện tử",
+          "isFeatured": true,
+          "date": "2025-01-10",
+          "quantity": 5
+        }
+      ],
+      "totalPrice": 2250000,
+      "date": "2025-12-07",
+      "status": "Đã xác nhận"
+    },
+    {
+      "id": "101d",
+      "userId": "05b2",
+      "userName": "huuhoa",
+      "userPhone": "123123123",
+      "items": [
+        {
+          "id": "1",
+          "name": "Bàn phím cơ RGB siêu nhạy",
+          "price": 890000,
+          "image": "./img/banphimrgb.png",
+          "description": "Bàn phím cơ thiết kế tinh tế, đèn RGB 16,8 triệu màu, switch xanh cho cảm giác bấm cực đã.",
+          "category": "Đồ điện tử",
+          "isFeatured": true,
+          "date": "2025-01-20",
+          "quantity": 1
+        }
+      ],
+      "tempPrice": 890000,
+      "discount": 0,
+      "totalPrice": 890000,
+      "shippingAddress": "120 Pho yen Lang",
+      "paymentMethod": "Tiền mặt (COD)",
+      "date": "2025-12-07",
+      "status": "Đã hủy"
+    },
+    {
+      "id": "383a",
+      "userId": "05b2",
+      "userName": "huuhoa",
+      "userPhone": "123123123",
+      "items": [
+        {
+          "id": "1",
+          "name": "Bàn phím cơ RGB siêu nhạy",
+          "price": 890000,
+          "image": "./img/banphimrgb.png",
+          "description": "Bàn phím cơ thiết kế tinh tế, đèn RGB 16,8 triệu màu, switch xanh cho cảm giác bấm cực đã.",
+          "category": "Đồ điện tử",
+          "isFeatured": true,
+          "date": "2025-01-20",
+          "quantity": 2
+        },
+        {
+          "id": "2",
+          "name": "Tai nghe Bluetooth Gaming RGB",
+          "price": 450000,
+          "image": "./img/tainghe.png",
+          "description": "Âm thanh vòm 7.1, micro lọc tiếng ồn, đèn RGB cực ngầu cho game thủ.",
+          "category": "Đồ điện tử",
+          "isFeatured": true,
+          "date": "2025-01-10",
+          "quantity": 1
+        },
+        {
+          "id": "5",
+          "name": "Loa Bluetooth mini",
+          "price": 290000,
+          "image": "./img/loabluetooth.png",
+          "description": "Loa nhỏ gọn, âm trầm mạnh, pin trâu lên đến 10 giờ.",
+          "category": "Đồ điện tử",
+          "isFeatured": true,
+          "date": "2025-01-22",
+          "quantity": 1
+        }
+      ],
+      "tempPrice": 2520000,
+      "discount": 0,
+      "totalPrice": 2520000,
+      "shippingAddress": "dasd",
+      "paymentMethod": "Tiền mặt (COD)",
+      "date": "2025-12-07",
+      "status": "Chờ xử lý"
+    },
+    {
+      "id": "cf0e",
+      "userId": "05b2",
+      "userName": "huuhoa",
+      "userPhone": "123123123",
+      "items": [
+        {
+          "id": "14",
+          "name": "Áo croptop nữ cá tính",
+          "price": 159000,
+          "image": "./img/croptop.png",
+          "description": "Thiết kế năng động, tôn dáng, item không thể thiếu của phái nữ.",
+          "category": "Quần áo",
+          "isFeatured": true,
+          "date": "2024-12-10",
+          "quantity": 1,
+          "selectedSize": "M",
+          "cartItemId": "14-M"
+        }
+      ],
+      "tempPrice": 159000,
+      "discount": 0,
+      "totalPrice": 159000,
+      "shippingAddress": "sss",
+      "paymentMethod": "Tiền mặt (COD)",
+      "date": "2025-12-07",
+      "status": "Chờ xử lý"
+    },
+    {
+      "id": "1048",
+      "userId": "05b2",
+      "userName": "huuhoa",
+      "userPhone": "123123123",
+      "items": [
+        {
+          "id": "5",
+          "name": "Loa Bluetooth mini",
+          "price": 290000,
+          "image": "./img/loabluetooth.png",
+          "description": "Loa nhỏ gọn, âm trầm mạnh, pin trâu lên đến 10 giờ.",
+          "category": "Đồ điện tử",
+          "isFeatured": true,
+          "date": "2025-01-22",
+          "quantity": 1,
+          "selectedSize": "Pro Edition",
+          "cartItemId": "5-Pro Edition"
+        }
+      ],
+      "tempPrice": 290000,
+      "discount": 0,
+      "totalPrice": 290000,
+      "shippingAddress": "ddad",
+      "paymentMethod": "Tiền mặt (COD)",
+      "date": "2025-12-08",
+      "status": "Đang giao"
+    },
+    {
+      "id": "908487",
+      "userId": "05b2",
+      "userName": "huuhoa",
+      "userPhone": "123123123",
+      "items": [
+        {
+          "id": "1",
+          "name": "Bàn phím cơ RGB siêu nhạy",
+          "price": 890000,
+          "image": "./img/banphimrgb.png",
+          "description": "Bàn phím cơ thiết kế tinh tế, đèn RGB 16,8 triệu màu, switch xanh cho cảm giác bấm cực đã.",
+          "category": "Đồ điện tử",
+          "isFeatured": true,
+          "date": "2025-01-20",
+          "quantity": 1
+        },
+        {
+          "id": "3",
+          "name": "Chuột gaming không dây",
+          "price": 260000,
+          "image": "./img/chuot.png",
+          "description": "Chuột siêu nhẹ 75g, DPI 12800, phản hồi nhanh chuẩn eSports.",
+          "category": "Đồ điện tử",
+          "isFeatured": false,
+          "date": "2024-12-28",
+          "quantity": 2,
+          "selectedSize": "Tiêu chuẩn",
+          "cartItemId": "3-Tiêu chuẩn"
+        },
+        {
+          "id": "5",
+          "name": "Loa Bluetooth mini",
+          "price": 290000,
+          "image": "./img/loabluetooth.png",
+          "description": "Loa nhỏ gọn, âm trầm mạnh, pin trâu lên đến 10 giờ.",
+          "category": "Đồ điện tử",
+          "isFeatured": true,
+          "date": "2025-01-22",
+          "quantity": 6,
+          "selectedSize": "Limited",
+          "cartItemId": "5-Limited"
+        },
+        {
+          "id": "15",
+          "name": "Áo khoác bomber thời thượng",
+          "price": 420000,
+          "image": "./img/bomber.png",
+          "description": "Bomber dáng rộng, chất liệu dày dặn, mặc lên chất vô cực.",
+          "category": "Quần áo",
+          "isFeatured": true,
+          "date": "2025-01-17",
+          "quantity": 1,
+          "selectedSize": "XL",
+          "cartItemId": "15-XL"
+        },
+        {
+          "id": "2",
+          "name": "Tai nghe Bluetooth Gaming RGB",
+          "price": 450000,
+          "image": "./img/tainghe.png",
+          "description": "Âm thanh vòm 7.1, micro lọc tiếng ồn, đèn RGB cực ngầu cho game thủ.",
+          "category": "Đồ điện tử",
+          "isFeatured": true,
+          "date": "2025-01-10",
+          "quantity": 1,
+          "selectedSize": "Pro Edition",
+          "cartItemId": "2-Pro Edition"
+        }
+      ],
+      "tempPrice": 4020000,
+      "discount": 0,
+      "totalPrice": 4020000,
+      "shippingAddress": "120 yen lang",
+      "paymentMethod": "Tiền mặt (COD)",
+      "date": "2025-12-08",
+      "status": "Chờ xử lý"
+    },
+    {
+      "id": "999550",
+      "userId": "05b2",
+      "userName": "huuhoa",
+      "userPhone": "123123123",
+      "items": [
+        {
+          "id": "2",
+          "name": "Tai nghe Bluetooth Gaming RGB",
+          "price": 450000,
+          "image": "./img/tainghe.png",
+          "description": "Âm thanh vòm 7.1, micro lọc tiếng ồn, đèn RGB cực ngầu cho game thủ.",
+          "category": "Đồ điện tử",
+          "isFeatured": true,
+          "date": "2025-01-10",
+          "quantity": 11,
+          "selectedSize": "Limited",
+          "cartItemId": "2-Limited"
+        },
+        {
+          "id": "1",
+          "name": "Bàn phím cơ RGB siêu nhạy",
+          "price": 890000,
+          "image": "./img/banphimrgb.png",
+          "description": "Bàn phím cơ thiết kế tinh tế, đèn RGB 16,8 triệu màu, switch xanh cho cảm giác bấm cực đã.",
+          "category": "Đồ điện tử",
+          "isFeatured": true,
+          "date": "2025-01-20",
+          "quantity": 5
+        },
+        {
+          "id": "7",
+          "name": "Đồng hồ thông minh Sport Pro",
+          "price": 690000,
+          "image": "./img/smartwatch.png",
+          "description": "Theo dõi sức khỏe, đo nhịp tim, chống nước IP67, đa dạng mặt đồng hồ.",
+          "category": "Đồ điện tử",
+          "isFeatured": true,
+          "date": "2025-01-25",
+          "quantity": 5
+        }
+      ],
+      "tempPrice": 12850000,
+      "discount": 0,
+      "totalPrice": 12850000,
+      "shippingAddress": "123123",
+      "paymentMethod": "Tiền mặt (COD)",
+      "date": "2025-12-08",
+      "status": "Đã xác nhận"
+    }
+  ],
+  "categories": [
+    {
+      "id": "1",
+      "name": "Đồ điện tử"
+    },
+    {
+      "id": "2",
+      "name": "Quần áo"
+    },
+    {
+      "id": "3",
+      "name": "Giày dép"
+    }
+  ],
+  "vouchers": [
+    {
+      "code": "GIANGSINH",
+      "discount": 10,
+      "type": "percent",
+      "id": "11c3"
+    },
+    {
+      "code": "GIAM50K",
+      "discount": 50000,
+      "type": "fixed",
+      "id": "46a0"
+    }
+  ]
+}

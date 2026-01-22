@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đăng nhập - HuuHoa</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/auth.css">
+
+</head>
+
+<body>
+    <header class="main-header">
+        <div class="header-top">
+            <div class="logo"><span>HuuHoa Auth</span></div>
+            <nav class="main-nav"><a href="index.html">Trang chủ</a></nav>
+        </div>
+    </header>
+
+    <div class="auth-container">
+        <div class="auth-tabs">
+            <div class="auth-tab active" id="tab-login" onclick="switchTab('login')">Đăng nhập</div>
+            <div class="auth-tab" id="tab-register" onclick="switchTab('register')">Đăng ký</div>
+        </div>
+
+        <form id="login-form">
+            <input type="email" id="login-email" class="form-control" placeholder="Email" required>
+            <input type="password" id="login-pass" class="form-control" placeholder="Mật khẩu" required>
+            <button class="btn btn-primary" style="width:100%">Đăng nhập</button>
+
+            <p style="margin-top:15px; text-align:right; font-size:0.9rem">
+                <a href="#" onclick="switchTab('forgot')" style="color:#4f46e5; text-decoration:none;">Quên mật
+                    khẩu?</a>
+            </p>
+        </form>
+
+        <form id="register-form" class="hidden">
+            <input type="text" id="reg-name" class="form-control" placeholder="Họ và tên" required>
+            <input type="email" id="reg-email" class="form-control" placeholder="Email" required>
+            <input type="text" id="reg-phone" class="form-control" placeholder="Số điện thoại" required>
+            <input type="password" id="reg-pass" class="form-control" placeholder="Mật khẩu" required>
+            <input type="password" id="reg-repass" class="form-control" placeholder="Nhập lại mật khẩu" required>
+            <button class="btn btn-primary" style="width:100%">Đăng ký</button>
+        </form>
+
+        <form id="forgot-form" class="hidden">
+            <h3 style="text-align:center; margin-bottom:15px; color:#374151;">Đặt lại mật khẩu</h3>
+            <p style="text-align:center; font-size:0.9rem; color:#6b7280; margin-bottom:20px;">
+                Nhập email và số điện thoại để xác minh danh tính.
+            </p>
+
+            <div class="form-group">
+                <input type="email" id="forgot-email" class="form-control" placeholder="Nhập Email đã đăng ký" required>
+            </div>
+            <div class="form-group">
+                <input type="text" id="forgot-phone" class="form-control" placeholder="Nhập Số điện thoại" required>
+            </div>
+
+            <div id="new-password-area" class="hidden"
+                style="margin-top:10px; border-top:1px dashed #ddd; padding-top:15px;">
+                <input type="password" id="new-pass" class="form-control" placeholder="Mật khẩu mới">
+                <input type="password" id="new-repass" class="form-control" placeholder="Nhập lại mật khẩu mới">
+            </div>
+
+            <button type="submit" class="btn btn-primary" id="btn-forgot-submit">Kiểm tra thông tin</button>
+
+            <p style="margin-top:15px; text-align:center; font-size:0.9rem">
+                <a href="#" onclick="switchTab('login')" style="color:#666;">Quay lại Đăng nhập</a>
+            </p>
+        </form>
+    </div>
+    <footer class="main-footer">
+        <p>Liên hệ: 0123 456 789 | Email: support@huuhoa.vn</p>
+        <p>© 2025 HuuHoa</p>
+    </footer>
+    <script src="js/auth.js"></script>
+</body>
+
+</html>

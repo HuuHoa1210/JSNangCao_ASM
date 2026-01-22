@@ -1,0 +1,141 @@
+/* --- checkout.css --- */
+.checkout-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    margin-top: 20px;
+}
+
+.checkout-box {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    font-weight: 600;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+}
+
+/* Payment Method */
+.payment-methods {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.payment-option {
+    border: 1px solid #ddd;
+    padding: 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    transition: 0.2s;
+}
+
+.payment-option:hover,
+.payment-option.selected {
+    border-color: #4f46e5;
+    background: #eef2ff;
+}
+
+/* Order Summary */
+.order-item {
+    display: flex;
+    gap: 10px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+    margin-bottom: 10px;
+}
+
+.order-item img {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.summary-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    font-size: 0.95rem;
+}
+
+.total-row {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #d32f2f;
+    border-top: 1px solid #ddd;
+    padding-top: 10px;
+}
+
+/* Voucher */
+.voucher-input-group {
+    display: flex;
+    gap: 10px;
+}
+
+/* STYLE MỚI CHO Ô CHỌN ĐỊA CHỈ */
+.address-option {
+    display: flex;
+    align-items: center; /* Căn giữa theo chiều dọc */
+    justify-content: flex-start; /* Căn sang trái */
+    gap: 15px; /* Khoảng cách giữa nút tròn và chữ */
+    
+    padding: 15px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    cursor: pointer;
+    background: white;
+    width: 100%;
+    transition: all 0.2s ease;
+    margin-bottom: 10px; /* Khoảng cách giữa các ô */
+}
+
+/* Hiệu ứng khi di chuột hoặc được chọn */
+.address-option:hover {
+    border-color: #4f46e5;
+    background-color: #f9fafb;
+}
+
+/* Chỉnh nút tròn (Radio) to ra xíu và có màu tím */
+.address-option input[type="radio"] {
+    accent-color: #4f46e5;
+    width: 18px;
+    height: 18px;
+    margin: 0;
+    cursor: pointer;
+    flex-shrink: 0; /* Không bị bóp méo */
+}
+
+/* Chỉnh phần chữ địa chỉ */
+.address-option span {
+    font-size: 0.95rem;
+    color: #374151;
+    font-weight: 500;
+    line-height: 1.4;
+    text-align: left; /* Đảm bảo chữ nằm bên trái */
+}
+
+@media (max-width: 768px) {
+    .checkout-container {
+        grid-template-columns: 1fr;
+    }
+}
